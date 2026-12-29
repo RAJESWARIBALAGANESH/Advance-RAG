@@ -1,0 +1,1 @@
+Advanced RAG combines retrieval with language generation. Documents are split into chunks, embedded into vectors, and stored in a vector database. A retriever finds relevant chunks for a user's question. LangGraph can coordinate query rewriting, retrieval, relevance checking, and answer generation. Source metadata helps users trace answers back to the original document.
