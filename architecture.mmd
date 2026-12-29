@@ -1,0 +1,13 @@
+flowchart TD
+    A[Streamlit UI: PDF/TXT upload + question] --> B[LangChain document loaders]
+    B --> C[Recursive text splitter]
+    C --> D[Gemini embeddings]
+    D --> E[(FAISS vector store)]
+    Q[User question + chat history] --> R[LangGraph: query rewriting]
+    R --> S[Semantic retrieval from FAISS]
+    E --> S
+    S --> G[Relevance grading node]
+    G -->|Relevant| H[Contextual answer generation]
+    G -->|Not relevant| F[Fallback response]
+    H --> O[Answer with source references]
+    F --> O
